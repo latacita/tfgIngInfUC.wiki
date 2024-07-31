@@ -12,7 +12,9 @@ Esta página contiene la lista de Trabajos Fin de Grado en Ingeniería Informát
 En general, para poder obtener la asignación de un Trabajo Fin de Grado, existen tres vías:
 
 * Solicitud de asignación de un Trabajo Fin de Grado de la oferta pública disponible. En este caso, se deberá realizar la solicitud a través del correspondiente formulario, en el plazo establecido en el mes de Septiembre para ello. Fuera de ese plazo, la solicitud se realizará por correo electrónico dirigido al profesor que proponga dicho Trabajo Fin de Grado, con copia al coordinador del grado.
-*  
+* Propuesta de un Trabajo Fin de Grado a un profesor: en este caso, el estudiante tiene una propuesta de Trabajo Fin de Grado que realizar, pero necesita un director que le dirija el Trabajo Fin de Grado. El estudiante podrá enviar esta propuesta al coordinador del grado
+* 
+
 
 # Plazos para el curso 2024/2025
 
