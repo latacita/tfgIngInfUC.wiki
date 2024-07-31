@@ -8,11 +8,16 @@ Esta página contiene la lista de Trabajos Fin de Grado en Ingeniería Informát
 * [Disponibilidad de Profesores]()
 
 ## Procedimiento de Solicitud y Asignación de Trabajos Fin de Grado
-Para obtener la asignación de un Trabajo Fin de Grado, el alumno podrá utilizar cualquiera de los siguientes mecanismos:
 
-**a. Solicitar la asignación de un Trabajo Fin de Grado ofertado por un profesor.**
-    
-En este caso, el alumno indicará su interés en realizar dicho Trabajo Fin de Grado. A continuación, de entre todas las solicitudes recibidas para la realización de dicha propuesta, se escogerá a un estudiante concreto, siguiendo para ello un procedimiento conocido y previamente definido.
+En general, para poder obtener la asignación de un Trabajo Fin de Grado, existen cuatro vías:
+
+* Solicitud de asignación de un Trabajo Fin de Grado de la oferta pública disponible. En este caso, se deberá realizar la solicitud a través del correspondiente formulario, en el plazo establecido en el mes de Septiembre para ello. Fuera de ese plazo, la solicitud se realizará por correo electrónico dirigido al profesor que proponga dicho Trabajo Fin de Grado, con copia al coordinador del grado.
+* Solicitud de asigación un director para un Trabajo Fin de Grado propuesto por un estudiante. En este caso, el estudiante tiene una propuesta de Trabajo Fin de Grado que realizar, pero necesita un director que le dirija el Trabajo Fin de Grado. El estudiante podrá enviar esta propuesta al coordinador del grado, junto con una lista de profesores que le gustaría tener como director. En este caso, no está garantizado que ningún profesor acepte dirigir dicha propuesta de Trabajo Fin de Grado. Tras asignársele director, el estudiante y dicho director deberán redactar a la mayor prontitud posible una propuesta de Trabajo Fin de Grado que enviar a la Comisión Académica de Grado para su aprobación. 
+* 
+
+
+
+
 
 **b. Selección de un director de Trabajo Fin de Grado, para la posterior elaboración de una propuesta de trabajo**. 
 
@@ -37,9 +42,4 @@ En este caso, el estudiante, en colaboración con su codirector en la empresa, e
 Reserva 
 
 
-En general, para poder obtener la asignación de un Trabajo Fin de Grado, existen tres vías:
-
-* Solicitud de asignación de un Trabajo Fin de Grado de la oferta pública disponible. En este caso, se deberá realizar la solicitud a través del correspondiente formulario, en el plazo establecido en el mes de Septiembre para ello. Fuera de ese plazo, la solicitud se realizará por correo electrónico dirigido al profesor que proponga dicho Trabajo Fin de Grado, con copia al coordinador del grado.
-* Propuesta de un Trabajo Fin de Grado . en este caso, el estudiante tiene una propuesta de Trabajo Fin de Grado que realizar, pero necesita un director que le dirija el Trabajo Fin de Grado. El estudiante podrá enviar esta propuesta al coordinador del grado
-* 
 
